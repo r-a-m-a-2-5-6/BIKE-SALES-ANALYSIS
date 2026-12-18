@@ -54,9 +54,7 @@ Bike-Sales-Analysis/
 ├── README.md
 ├── Excel Project Dataset.xlsx
 │
-└── screenshots/
-    ├── bike-sales-dashboard.png
-    └── dataset-preview.png
+└── screenshots
 ```
 
 ## 💡 Key Learnings
